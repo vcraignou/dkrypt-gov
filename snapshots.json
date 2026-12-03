@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:30:09.077667+00:00",
+  "generated_at": "2026-12-03T00:30:08.838768+00:00",
   "count": 15,
   "snapshots": [
     {
@@ -22,60 +22,60 @@
         "tvl_change_3m_pct": null
       },
       "tokenomics": {
-        "market_cap": 2909629859,
-        "fdv": 4243693576,
-        "mc_fdv": 0.6856361815224521,
+        "market_cap": 2899457665,
+        "fdv": 4228958206,
+        "mc_fdv": 0.6856198438864402,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 1329095314.04,
-        "fees_1y": 900548653.58,
-        "revenues_90d_arr": 119245151.22,
-        "revenues_1y": 67768042.0
+        "fees_90d_arr": 1299632031.43,
+        "fees_1y": 901520504.04,
+        "revenues_90d_arr": 117451760.22,
+        "revenues_1y": 67945874.0
       },
       "valuation": {
-        "fdv_fees_90d": 3.2,
-        "fdv_revenues_90d": 35.71,
+        "fdv_fees_90d": 3.22,
+        "fdv_revenues_90d": 35.67,
         "peer_table": [
           {
             "name": "Uniswap",
             "type": "Protocol",
-            "fees_90d_arr": 1329095314.04,
-            "revenues_90d_arr": 119245151.22,
-            "fdv_or_mc": 4258710718.0,
-            "fdv_fees_90d": 3.2,
-            "fdv_revenues_90d": 35.71,
+            "fees_90d_arr": 1299632031.43,
+            "revenues_90d_arr": 117451760.22,
+            "fdv_or_mc": 4189344997.0,
+            "fdv_fees_90d": 3.22,
+            "fdv_revenues_90d": 35.67,
             "highlight": true
           },
           {
             "name": "Raydium",
             "type": "Protocol",
-            "fees_90d_arr": 286125580.5,
-            "revenues_90d_arr": 46577134.94,
-            "fdv_or_mc": 734999424.0,
-            "fdv_fees_90d": 2.57,
-            "fdv_revenues_90d": 15.78,
+            "fees_90d_arr": 286104073.89,
+            "revenues_90d_arr": 46591041.44,
+            "fdv_or_mc": 728731994.0,
+            "fdv_fees_90d": 2.55,
+            "fdv_revenues_90d": 15.64,
             "highlight": false
           },
           {
             "name": "Pancakeswap",
             "type": "Protocol",
-            "fees_90d_arr": 181381104.34,
-            "revenues_90d_arr": 59987144.59,
-            "fdv_or_mc": 511931971.0,
-            "fdv_fees_90d": 2.82,
-            "fdv_revenues_90d": 8.53,
+            "fees_90d_arr": 178764441.04,
+            "revenues_90d_arr": 59136314.95,
+            "fdv_or_mc": 500685979.0,
+            "fdv_fees_90d": 2.8,
+            "fdv_revenues_90d": 8.47,
             "highlight": false
           },
           {
             "name": "Jupiter",
             "type": "Protocol",
-            "fees_90d_arr": 263816834.97,
-            "revenues_90d_arr": 91104958.94,
-            "fdv_or_mc": 1639098856.0,
-            "fdv_fees_90d": 6.21,
-            "fdv_revenues_90d": 17.99,
+            "fees_90d_arr": 263339374.41,
+            "revenues_90d_arr": 91037527.21,
+            "fdv_or_mc": 1566564396.0,
+            "fdv_fees_90d": 5.95,
+            "fdv_revenues_90d": 17.21,
             "highlight": false
           },
           {
@@ -83,9 +83,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -93,9 +93,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -103,9 +103,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -113,9 +113,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -123,9 +123,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -133,9 +133,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -148,7 +148,7 @@
         "tokenomics": "orange"
       },
       "conclusion": "Valuation appears relatively attractive versus current fee generation.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "Hyperliquid",
@@ -166,34 +166,34 @@
         "updated_at": "05-09-2025"
       },
       "adoption": {
-        "tvl": 7366410682.0,
-        "tvl_change_3m_pct": 10.85953240702624
+        "tvl": 7344208845.0,
+        "tvl_change_3m_pct": 10.525409674171925
       },
       "tokenomics": {
-        "market_cap": 16071330442,
-        "fdv": 64232977130,
-        "mc_fdv": 0.25020372961187076,
+        "market_cap": 15255265112,
+        "fdv": 60972202065,
+        "mc_fdv": 0.25020033056600083,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 1128840731.67,
-        "fees_1y": 902414928.69,
-        "revenues_90d_arr": 886496661.89,
-        "revenues_1y": 686036072.0
+        "fees_90d_arr": 1133470022.61,
+        "fees_1y": 901976554.69,
+        "revenues_90d_arr": 889182327.83,
+        "revenues_1y": 685861279.0
       },
       "valuation": {
-        "fdv_fees_90d": 56.95,
-        "fdv_revenues_90d": 72.52,
+        "fdv_fees_90d": 53.84,
+        "fdv_revenues_90d": 68.63,
         "peer_table": [
           {
             "name": "Hyperliquid",
             "type": "Protocol",
-            "fees_90d_arr": 1128840731.67,
-            "revenues_90d_arr": 886496661.89,
-            "fdv_or_mc": 64286658799.0,
-            "fdv_fees_90d": 56.95,
-            "fdv_revenues_90d": 72.52,
+            "fees_90d_arr": 1133470022.61,
+            "revenues_90d_arr": 889182327.83,
+            "fdv_or_mc": 61022166132.0,
+            "fdv_fees_90d": 53.84,
+            "fdv_revenues_90d": 68.63,
             "highlight": true
           },
           {
@@ -201,9 +201,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -211,9 +211,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -221,9 +221,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -231,9 +231,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -241,9 +241,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -251,9 +251,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -266,7 +266,7 @@
         "tokenomics": "red"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "Raydium",
@@ -284,34 +284,34 @@
         "updated_at": null
       },
       "adoption": {
-        "tvl": 804737360.0,
-        "tvl_change_3m_pct": -25.46064360014939
+        "tvl": 788581477.0,
+        "tvl_change_3m_pct": -26.957093474045244
       },
       "tokenomics": {
-        "market_cap": 356012246,
-        "fdv": 731898286,
-        "mc_fdv": 0.48642311754231926,
+        "market_cap": 355841967,
+        "fdv": 731548222,
+        "mc_fdv": 0.48642311784608505,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 286125580.5,
-        "fees_1y": 161936454.0,
-        "revenues_90d_arr": 46577134.94,
-        "revenues_1y": 25498479.0
+        "fees_90d_arr": 286104073.89,
+        "fees_1y": 161791058.0,
+        "revenues_90d_arr": 46591041.44,
+        "revenues_1y": 25485374.0
       },
       "valuation": {
-        "fdv_fees_90d": 2.57,
-        "fdv_revenues_90d": 15.78,
+        "fdv_fees_90d": 2.55,
+        "fdv_revenues_90d": 15.64,
         "peer_table": [
           {
             "name": "Raydium",
             "type": "Protocol",
-            "fees_90d_arr": 286125580.5,
-            "revenues_90d_arr": 46577134.94,
-            "fdv_or_mc": 734999424.0,
-            "fdv_fees_90d": 2.57,
-            "fdv_revenues_90d": 15.78,
+            "fees_90d_arr": 286104073.89,
+            "revenues_90d_arr": 46591041.44,
+            "fdv_or_mc": 728731994.0,
+            "fdv_fees_90d": 2.55,
+            "fdv_revenues_90d": 15.64,
             "highlight": true
           },
           {
@@ -319,9 +319,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -329,9 +329,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -339,9 +339,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -349,9 +349,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -359,9 +359,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -369,9 +369,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -384,7 +384,7 @@
         "tokenomics": "red"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "Jupiter",
@@ -402,34 +402,34 @@
         "updated_at": "18-09-2025"
       },
       "adoption": {
-        "tvl": 1562397017.87362,
-        "tvl_change_3m_pct": -11.464732628120922
+        "tvl": 1546694918.3608499,
+        "tvl_change_3m_pct": -12.354512602582835
       },
       "tokenomics": {
-        "market_cap": 793256807,
-        "fdv": 1639745306,
-        "mc_fdv": 0.483768304807698,
+        "market_cap": 763176728,
+        "fdv": 1577566615,
+        "mc_fdv": 0.48376830540369925,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 263816834.97,
-        "fees_1y": 259199490.45,
-        "revenues_90d_arr": 91104958.94,
-        "revenues_1y": 85922169.71
+        "fees_90d_arr": 263339374.41,
+        "fees_1y": 258851132.19,
+        "revenues_90d_arr": 91037527.21,
+        "revenues_1y": 85834636.71
       },
       "valuation": {
-        "fdv_fees_90d": 6.21,
-        "fdv_revenues_90d": 17.99,
+        "fdv_fees_90d": 5.95,
+        "fdv_revenues_90d": 17.21,
         "peer_table": [
           {
             "name": "Jupiter",
             "type": "Protocol",
-            "fees_90d_arr": 263816834.97,
-            "revenues_90d_arr": 91104958.94,
-            "fdv_or_mc": 1639098856.0,
-            "fdv_fees_90d": 6.21,
-            "fdv_revenues_90d": 17.99,
+            "fees_90d_arr": 263339374.41,
+            "revenues_90d_arr": 91037527.21,
+            "fdv_or_mc": 1566564396.0,
+            "fdv_fees_90d": 5.95,
+            "fdv_revenues_90d": 17.21,
             "highlight": true
           },
           {
@@ -437,9 +437,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -447,9 +447,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -457,9 +457,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -467,9 +467,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -477,9 +477,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -487,9 +487,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -502,7 +502,7 @@
         "tokenomics": "red"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "PancakeSwap",
@@ -520,34 +520,34 @@
         "updated_at": "10-02-2025"
       },
       "adoption": {
-        "tvl": 1875039401.0,
-        "tvl_change_3m_pct": -15.192968717999445
+        "tvl": 1852083390.0,
+        "tvl_change_3m_pct": -16.310013392998712
       },
       "tokenomics": {
-        "market_cap": 494547734,
-        "fdv": 512515490,
-        "mc_fdv": 0.9649420235084016,
+        "market_cap": 484817827,
+        "fdv": 502432023,
+        "mc_fdv": 0.9649421310870545,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 181381104.34,
-        "fees_1y": 158794747.68,
-        "revenues_90d_arr": 59987144.59,
-        "revenues_1y": 53563786.39
+        "fees_90d_arr": 178764441.04,
+        "fees_1y": 158396830.03,
+        "revenues_90d_arr": 59136314.95,
+        "revenues_1y": 53424143.71
       },
       "valuation": {
-        "fdv_fees_90d": 2.82,
-        "fdv_revenues_90d": 8.53,
+        "fdv_fees_90d": 2.8,
+        "fdv_revenues_90d": 8.47,
         "peer_table": [
           {
             "name": "Pancakeswap",
             "type": "Protocol",
-            "fees_90d_arr": 181381104.34,
-            "revenues_90d_arr": 59987144.59,
-            "fdv_or_mc": 511931971.0,
-            "fdv_fees_90d": 2.82,
-            "fdv_revenues_90d": 8.53,
+            "fees_90d_arr": 178764441.04,
+            "revenues_90d_arr": 59136314.95,
+            "fdv_or_mc": 500685979.0,
+            "fdv_fees_90d": 2.8,
+            "fdv_revenues_90d": 8.47,
             "highlight": true
           },
           {
@@ -555,9 +555,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -565,9 +565,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -575,9 +575,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -585,9 +585,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -595,9 +595,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -605,9 +605,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -620,7 +620,7 @@
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "Aerodrome",
@@ -638,13 +638,13 @@
         "updated_at": "2026-05-08"
       },
       "adoption": {
-        "tvl": 286290594.0,
-        "tvl_change_3m_pct": -13.51840621831003
+        "tvl": 275221021.0,
+        "tvl_change_3m_pct": -16.862261502367193
       },
       "tokenomics": {
-        "market_cap": 82403655,
-        "fdv": 788189881,
-        "mc_fdv": 0.10454797376420517,
+        "market_cap": 79613588,
+        "fdv": 771394537,
+        "mc_fdv": 0.10320735263387015,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
@@ -663,9 +663,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -673,9 +673,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -683,9 +683,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -693,9 +693,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -703,9 +703,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -713,9 +713,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -728,7 +728,7 @@
         "tokenomics": "red"
       },
       "conclusion": "Overall profile appears balanced, with no immediate extreme positive or negative signal.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "Aave",
@@ -746,64 +746,64 @@
         "updated_at": "03-03-2026"
       },
       "adoption": {
-        "tvl": 15863129952.0,
-        "tvl_change_3m_pct": -10.77885595993454
+        "tvl": 15841206753.0,
+        "tvl_change_3m_pct": -10.146361898081624
       },
       "tokenomics": {
-        "market_cap": 1496239013,
-        "fdv": 1549997768,
-        "mc_fdv": 0.9653168823143751,
+        "market_cap": 1463516473,
+        "fdv": 1516095625,
+        "mc_fdv": 0.9653193696143012,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 479356836.0,
-        "fees_1y": 581365166.26,
-        "revenues_90d_arr": 74616921.61,
-        "revenues_1y": 85641089.43
+        "fees_90d_arr": 491422150.28,
+        "fees_1y": 583238252.26,
+        "revenues_90d_arr": 82849577.72,
+        "revenues_1y": 87515369.43
       },
       "valuation": {
-        "fdv_fees_90d": 3.24,
-        "fdv_revenues_90d": 20.8,
+        "fdv_fees_90d": 3.07,
+        "fdv_revenues_90d": 18.2,
         "peer_table": [
           {
             "name": "Aave",
             "type": "Protocol",
-            "fees_90d_arr": 479356836.0,
-            "revenues_90d_arr": 74616921.61,
-            "fdv_or_mc": 1551878384.0,
-            "fdv_fees_90d": 3.24,
-            "fdv_revenues_90d": 20.8,
+            "fees_90d_arr": 491422150.28,
+            "revenues_90d_arr": 82849577.72,
+            "fdv_or_mc": 1507759225.0,
+            "fdv_fees_90d": 3.07,
+            "fdv_revenues_90d": 18.2,
             "highlight": true
           },
           {
             "name": "Morpho",
             "type": "Protocol",
-            "fees_90d_arr": 326071243.16,
+            "fees_90d_arr": 326366463.27,
             "revenues_90d_arr": 0.0,
-            "fdv_or_mc": 1571052258.0,
-            "fdv_fees_90d": 4.82,
+            "fdv_or_mc": 1539511159.0,
+            "fdv_fees_90d": 4.72,
             "fdv_revenues_90d": null,
             "highlight": false
           },
           {
             "name": "Euler",
             "type": "Protocol",
-            "fees_90d_arr": 7822383.94,
-            "revenues_90d_arr": 76770.65,
-            "fdv_or_mc": 33159304.0,
-            "fdv_fees_90d": 4.24,
-            "fdv_revenues_90d": 431.93,
+            "fees_90d_arr": 7714911.72,
+            "revenues_90d_arr": 76605.02,
+            "fdv_or_mc": 27858453.0,
+            "fdv_fees_90d": 3.61,
+            "fdv_revenues_90d": 363.66,
             "highlight": false
           },
           {
             "name": "Kamino",
             "type": "Protocol",
-            "fees_90d_arr": 55480101.39,
-            "revenues_90d_arr": 7335802.44,
-            "fdv_or_mc": 231511346.0,
-            "fdv_fees_90d": 4.17,
-            "fdv_revenues_90d": 31.56,
+            "fees_90d_arr": 55413756.56,
+            "revenues_90d_arr": 7306115.78,
+            "fdv_or_mc": 221489436.0,
+            "fdv_fees_90d": 4.0,
+            "fdv_revenues_90d": 30.32,
             "highlight": false
           },
           {
@@ -811,9 +811,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -821,9 +821,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -831,9 +831,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -841,9 +841,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -851,9 +851,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -861,9 +861,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -876,7 +876,7 @@
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "Sky",
@@ -894,34 +894,34 @@
         "updated_at": "08-05-2026"
       },
       "adoption": {
-        "tvl": 4006819305.0,
-        "tvl_change_3m_pct": -26.03684638791054
+        "tvl": 3989748355.0,
+        "tvl_change_3m_pct": -30.36580560401689
       },
       "tokenomics": {
-        "market_cap": 1180990723,
-        "fdv": 1189638009,
-        "mc_fdv": 0.9927311619714733,
+        "market_cap": 1180041098,
+        "fdv": 1188816218,
+        "mc_fdv": 0.9926186067559183,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 331593760.28,
-        "fees_1y": 378072603.0,
-        "revenues_90d_arr": 164511875.33,
-        "revenues_1y": 184496594.0
+        "fees_90d_arr": 331691478.89,
+        "fees_1y": 377721432.0,
+        "revenues_90d_arr": 164259822.56,
+        "revenues_1y": 184108661.0
       },
       "valuation": {
-        "fdv_fees_90d": 3.59,
-        "fdv_revenues_90d": 7.24,
+        "fdv_fees_90d": 3.57,
+        "fdv_revenues_90d": 7.21,
         "peer_table": [
           {
             "name": "Sky",
             "type": "Protocol",
-            "fees_90d_arr": 331593760.28,
-            "revenues_90d_arr": 164511875.33,
-            "fdv_or_mc": 1190656752.0,
-            "fdv_fees_90d": 3.59,
-            "fdv_revenues_90d": 7.24,
+            "fees_90d_arr": 331691478.89,
+            "revenues_90d_arr": 164259822.56,
+            "fdv_or_mc": 1183596493.0,
+            "fdv_fees_90d": 3.57,
+            "fdv_revenues_90d": 7.21,
             "highlight": true
           },
           {
@@ -929,9 +929,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -939,9 +939,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -949,9 +949,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -959,9 +959,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -969,9 +969,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -979,9 +979,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -994,7 +994,7 @@
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "Spark",
@@ -1012,34 +1012,34 @@
         "updated_at": "04-09-2025"
       },
       "adoption": {
-        "tvl": 3996369583.21272,
-        "tvl_change_3m_pct": -33.01811106790085
+        "tvl": 3989797247.8578596,
+        "tvl_change_3m_pct": -32.54961394482274
       },
       "tokenomics": {
         "market_cap": null,
         "fdv": null,
-        "mc_fdv": 130986845.0,
+        "mc_fdv": 134344252.0,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 219029447.39,
-        "fees_1y": 170479290.0,
-        "revenues_90d_arr": 11508819.06,
-        "revenues_1y": 6775887.0
+        "fees_90d_arr": 219106142.0,
+        "fees_1y": 170466167.0,
+        "revenues_90d_arr": 11125459.56,
+        "revenues_1y": 6682485.0
       },
       "valuation": {
-        "fdv_fees_90d": 0.6,
-        "fdv_revenues_90d": 11.38,
+        "fdv_fees_90d": 0.61,
+        "fdv_revenues_90d": 12.08,
         "peer_table": [
           {
             "name": "Spark",
             "type": "Protocol",
-            "fees_90d_arr": 219029447.39,
-            "revenues_90d_arr": 11508819.06,
-            "fdv_or_mc": 130986845.0,
-            "fdv_fees_90d": 0.6,
-            "fdv_revenues_90d": 11.38,
+            "fees_90d_arr": 219106142.0,
+            "revenues_90d_arr": 11125459.56,
+            "fdv_or_mc": 134344252.0,
+            "fdv_fees_90d": 0.61,
+            "fdv_revenues_90d": 12.08,
             "highlight": true
           },
           {
@@ -1047,9 +1047,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -1057,9 +1057,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -1067,9 +1067,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -1077,9 +1077,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -1087,9 +1087,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -1097,9 +1097,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -1112,7 +1112,7 @@
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "Ethena",
@@ -1130,34 +1130,34 @@
         "updated_at": "2026-05-08"
       },
       "adoption": {
-        "tvl": 5145035064.86234,
-        "tvl_change_3m_pct": 9.905382186953315
+        "tvl": 5123003477.55763,
+        "tvl_change_3m_pct": 9.4347556523654
       },
       "tokenomics": {
-        "market_cap": 1413419771,
-        "fdv": 1570466412,
-        "mc_fdv": 0.9000000001273507,
+        "market_cap": 1434207010,
+        "fdv": 1593563344,
+        "mc_fdv": 0.9000000002510098,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 245413483.95,
-        "fees_1y": 230971349.04,
-        "revenues_90d_arr": 1129141.01,
-        "revenues_1y": 2142409.72
+        "fees_90d_arr": 229297643.0,
+        "fees_1y": 230997373.04,
+        "revenues_90d_arr": 1153515.26,
+        "revenues_1y": 2148433.72
       },
       "valuation": {
-        "fdv_fees_90d": 6.44,
-        "fdv_revenues_90d": 1399.16,
+        "fdv_fees_90d": 6.85,
+        "fdv_revenues_90d": 1360.95,
         "peer_table": [
           {
             "name": "Ethena",
             "type": "Protocol",
-            "fees_90d_arr": 245413483.95,
-            "revenues_90d_arr": 1129141.01,
-            "fdv_or_mc": 1579845525.0,
-            "fdv_fees_90d": 6.44,
-            "fdv_revenues_90d": 1399.16,
+            "fees_90d_arr": 229297643.0,
+            "revenues_90d_arr": 1153515.26,
+            "fdv_or_mc": 1569875336.0,
+            "fdv_fees_90d": 6.85,
+            "fdv_revenues_90d": 1360.95,
             "highlight": true
           },
           {
@@ -1165,9 +1165,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -1175,9 +1175,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -1185,9 +1185,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -1195,9 +1195,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -1205,9 +1205,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -1215,9 +1215,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -1230,7 +1230,7 @@
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "Kamino",
@@ -1248,34 +1248,34 @@
         "updated_at": "15-09-2025"
       },
       "adoption": {
-        "tvl": 1172911141.0,
-        "tvl_change_3m_pct": -10.294609261159437
+        "tvl": 1171637066.0,
+        "tvl_change_3m_pct": -10.3920517627356
       },
       "tokenomics": {
-        "market_cap": 140938228,
-        "fdv": 230295309,
-        "mc_fdv": 0.6119891395616747,
+        "market_cap": 136322719,
+        "fdv": 222479596,
+        "mc_fdv": 0.6127425680870079,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 55480101.39,
-        "fees_1y": 59772050.0,
-        "revenues_90d_arr": 7335802.44,
-        "revenues_1y": 8836013.0
+        "fees_90d_arr": 55413756.56,
+        "fees_1y": 59680927.0,
+        "revenues_90d_arr": 7306115.78,
+        "revenues_1y": 8822844.0
       },
       "valuation": {
-        "fdv_fees_90d": 4.17,
-        "fdv_revenues_90d": 31.56,
+        "fdv_fees_90d": 4.0,
+        "fdv_revenues_90d": 30.32,
         "peer_table": [
           {
             "name": "Kamino",
             "type": "Protocol",
-            "fees_90d_arr": 55480101.39,
-            "revenues_90d_arr": 7335802.44,
-            "fdv_or_mc": 231511346.0,
-            "fdv_fees_90d": 4.17,
-            "fdv_revenues_90d": 31.56,
+            "fees_90d_arr": 55413756.56,
+            "revenues_90d_arr": 7306115.78,
+            "fdv_or_mc": 221489436.0,
+            "fdv_fees_90d": 4.0,
+            "fdv_revenues_90d": 30.32,
             "highlight": true
           },
           {
@@ -1283,9 +1283,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -1293,9 +1293,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -1303,9 +1303,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -1313,9 +1313,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -1323,9 +1323,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -1333,9 +1333,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -1348,7 +1348,7 @@
         "tokenomics": "orange"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "Morpho",
@@ -1366,33 +1366,33 @@
         "updated_at": "01-09-2025"
       },
       "adoption": {
-        "tvl": 9687774015.0,
-        "tvl_change_3m_pct": 2.6120253991646303
+        "tvl": 9706862743.0,
+        "tvl_change_3m_pct": 2.8142114781690486
       },
       "tokenomics": {
-        "market_cap": 1108068338,
-        "fdv": 1569526929,
-        "mc_fdv": 0.7059887393623687,
+        "market_cap": 1091551657,
+        "fdv": 1546035712,
+        "mc_fdv": 0.7060326281777377,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 326071243.16,
-        "fees_1y": 220082916.2,
+        "fees_90d_arr": 326366463.27,
+        "fees_1y": 220312640.2,
         "revenues_90d_arr": 0.0,
         "revenues_1y": 0.0
       },
       "valuation": {
-        "fdv_fees_90d": 4.82,
+        "fdv_fees_90d": 4.72,
         "fdv_revenues_90d": null,
         "peer_table": [
           {
             "name": "Morpho",
             "type": "Protocol",
-            "fees_90d_arr": 326071243.16,
+            "fees_90d_arr": 326366463.27,
             "revenues_90d_arr": 0.0,
-            "fdv_or_mc": 1571052258.0,
-            "fdv_fees_90d": 4.82,
+            "fdv_or_mc": 1539511159.0,
+            "fdv_fees_90d": 4.72,
             "fdv_revenues_90d": null,
             "highlight": true
           },
@@ -1401,9 +1401,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -1411,9 +1411,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -1421,9 +1421,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -1431,9 +1431,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -1441,9 +1441,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -1451,9 +1451,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -1466,7 +1466,7 @@
         "tokenomics": "orange"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "Euler",
@@ -1484,34 +1484,34 @@
         "updated_at": "01-09-2025"
       },
       "adoption": {
-        "tvl": 221203346.0,
-        "tvl_change_3m_pct": -37.482631767746135
+        "tvl": 219543319.0,
+        "tvl_change_3m_pct": -37.54375210373083
       },
       "tokenomics": {
-        "market_cap": 27488630,
-        "fdv": 31089083,
-        "mc_fdv": 0.8841891541156103,
+        "market_cap": 23661420,
+        "fdv": 26760586,
+        "mc_fdv": 0.8841891578906381,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 7822383.94,
-        "fees_1y": 26305948.0,
-        "revenues_90d_arr": 76770.65,
-        "revenues_1y": 1216871.75
+        "fees_90d_arr": 7714911.72,
+        "fees_1y": 26113345.0,
+        "revenues_90d_arr": 76605.02,
+        "revenues_1y": 1204710.92
       },
       "valuation": {
-        "fdv_fees_90d": 4.24,
-        "fdv_revenues_90d": 431.93,
+        "fdv_fees_90d": 3.61,
+        "fdv_revenues_90d": 363.66,
         "peer_table": [
           {
             "name": "Euler",
             "type": "Protocol",
-            "fees_90d_arr": 7822383.94,
-            "revenues_90d_arr": 76770.65,
-            "fdv_or_mc": 33159304.0,
-            "fdv_fees_90d": 4.24,
-            "fdv_revenues_90d": 431.93,
+            "fees_90d_arr": 7714911.72,
+            "revenues_90d_arr": 76605.02,
+            "fdv_or_mc": 27858453.0,
+            "fdv_fees_90d": 3.61,
+            "fdv_revenues_90d": 363.66,
             "highlight": true
           },
           {
@@ -1519,9 +1519,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -1529,9 +1529,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -1539,9 +1539,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -1549,9 +1549,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -1559,9 +1559,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -1569,9 +1569,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -1584,7 +1584,7 @@
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "Lido",
@@ -1602,34 +1602,34 @@
         "updated_at": "15-09-2025"
       },
       "adoption": {
-        "tvl": 16107058205.0,
-        "tvl_change_3m_pct": -31.304666581288064
+        "tvl": 15969077658.0,
+        "tvl_change_3m_pct": -31.047413446875417
       },
       "tokenomics": {
-        "market_cap": 195147741,
-        "fdv": 237123556,
-        "mc_fdv": 0.8229791434133182,
+        "market_cap": 194344324,
+        "fdv": 236147325,
+        "mc_fdv": 0.8229791465984211,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 602004480.72,
-        "fees_1y": 565453795.0,
-        "revenues_90d_arr": 33428184.33,
-        "revenues_1y": 30997476.0
+        "fees_90d_arr": 599962293.56,
+        "fees_1y": 564508554.0,
+        "revenues_90d_arr": 33292424.61,
+        "revenues_1y": 30964779.0
       },
       "valuation": {
         "fdv_fees_90d": 0.39,
-        "fdv_revenues_90d": 7.11,
+        "fdv_revenues_90d": 7.06,
         "peer_table": [
           {
             "name": "Lido",
             "type": "Protocol",
-            "fees_90d_arr": 602004480.72,
-            "revenues_90d_arr": 33428184.33,
-            "fdv_or_mc": 237638694.0,
+            "fees_90d_arr": 599962293.56,
+            "revenues_90d_arr": 33292424.61,
+            "fdv_or_mc": 235203217.0,
             "fdv_fees_90d": 0.39,
-            "fdv_revenues_90d": 7.11,
+            "fdv_revenues_90d": 7.06,
             "highlight": true
           },
           {
@@ -1637,9 +1637,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -1647,9 +1647,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -1657,9 +1657,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -1667,9 +1667,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -1677,9 +1677,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -1687,9 +1687,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -1702,7 +1702,7 @@
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     },
     {
       "protocol": "Jito",
@@ -1720,34 +1720,34 @@
         "updated_at": "15-09-2025"
       },
       "adoption": {
-        "tvl": 730051155.22902,
-        "tvl_change_3m_pct": -27.677431076219307
+        "tvl": 715349448.48458,
+        "tvl_change_3m_pct": -29.133856686543037
       },
       "tokenomics": {
-        "market_cap": 127430694,
-        "fdv": 231654784,
-        "mc_fdv": 0.5500887648407037,
+        "market_cap": 125404306,
+        "fdv": 227663550,
+        "mc_fdv": 0.5508317251487996,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 109698109.83,
-        "fees_1y": 122916602.0,
-        "revenues_90d_arr": 8124737.78,
-        "revenues_1y": 8781750.0
+        "fees_90d_arr": 109103983.11,
+        "fees_1y": 122281502.0,
+        "revenues_90d_arr": 8030571.83,
+        "revenues_1y": 8747675.0
       },
       "valuation": {
-        "fdv_fees_90d": 2.12,
-        "fdv_revenues_90d": 28.63,
+        "fdv_fees_90d": 2.1,
+        "fdv_revenues_90d": 28.47,
         "peer_table": [
           {
             "name": "Jito",
             "type": "Protocol",
-            "fees_90d_arr": 109698109.83,
-            "revenues_90d_arr": 8124737.78,
-            "fdv_or_mc": 232636495.0,
-            "fdv_fees_90d": 2.12,
-            "fdv_revenues_90d": 28.63,
+            "fees_90d_arr": 109103983.11,
+            "revenues_90d_arr": 8030571.83,
+            "fdv_or_mc": 228624311.0,
+            "fdv_fees_90d": 2.1,
+            "fdv_revenues_90d": 28.47,
             "highlight": true
           },
           {
@@ -1755,9 +1755,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 29015422976.0,
+            "fdv_or_mc": 28620924928.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 5.33,
+            "fdv_revenues_90d": 5.26,
             "highlight": false
           },
           {
@@ -1765,9 +1765,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 12704509952.0,
+            "fdv_or_mc": 12927711232.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.19,
+            "fdv_revenues_90d": 4.27,
             "highlight": false
           },
           {
@@ -1775,9 +1775,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 61761806336.0,
+            "fdv_or_mc": 62627545088.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 10.69,
+            "fdv_revenues_90d": 10.84,
             "highlight": false
           },
           {
@@ -1785,9 +1785,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 66483269632.0,
+            "fdv_or_mc": 67915051008.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 13.08,
+            "fdv_revenues_90d": 13.36,
             "highlight": false
           },
           {
@@ -1795,9 +1795,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 860709584896.0,
+            "fdv_or_mc": 863338692608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 4.51,
+            "fdv_revenues_90d": 4.53,
             "highlight": false
           },
           {
@@ -1805,9 +1805,9 @@
             "type": "Company",
             "fees_90d_arr": null,
             "revenues_90d_arr": null,
-            "fdv_or_mc": 114120056832.0,
+            "fdv_or_mc": 115838148608.0,
             "fdv_fees_90d": null,
-            "fdv_revenues_90d": 16.41,
+            "fdv_revenues_90d": 16.65,
             "highlight": false
           }
         ]
@@ -1820,7 +1820,7 @@
         "tokenomics": "red"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-02T00:30:09.077667+00:00"
+      "generated_at": "2026-12-03T00:30:08.838768+00:00"
     }
   ]
 }
