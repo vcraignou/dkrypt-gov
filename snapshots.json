@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:30:12.701514+00:00",
+  "generated_at": "2026-12-07T00:30:08.797408+00:00",
   "count": 15,
   "snapshots": [
     {
@@ -22,60 +22,60 @@
         "tvl_change_3m_pct": null
       },
       "tokenomics": {
-        "market_cap": 2285212181,
-        "fdv": 3333716712,
-        "mc_fdv": 0.6854848142237708,
+        "market_cap": 2441633828,
+        "fdv": 3562011430,
+        "mc_fdv": 0.6854649054284477,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 1209438902.64,
-        "fees_1y": 910868824.67,
-        "revenues_90d_arr": 115825583.83,
-        "revenues_1y": 70319854.0
+        "fees_90d_arr": 1175378088.14,
+        "fees_1y": 908998991.67,
+        "revenues_90d_arr": 112726827.11,
+        "revenues_1y": 70187020.0
       },
       "valuation": {
-        "fdv_fees_90d": 2.74,
-        "fdv_revenues_90d": 28.65,
+        "fdv_fees_90d": 3.02,
+        "fdv_revenues_90d": 31.46,
         "peer_table": [
           {
             "name": "Uniswap",
             "type": "Protocol",
-            "fees_90d_arr": 1209438902.64,
-            "revenues_90d_arr": 115825583.83,
-            "fdv_or_mc": 3318718503.0,
-            "fdv_fees_90d": 2.74,
-            "fdv_revenues_90d": 28.65,
+            "fees_90d_arr": 1175378088.14,
+            "revenues_90d_arr": 112726827.11,
+            "fdv_or_mc": 3546162170.0,
+            "fdv_fees_90d": 3.02,
+            "fdv_revenues_90d": 31.46,
             "highlight": true
           },
           {
             "name": "Raydium",
             "type": "Protocol",
-            "fees_90d_arr": 276570655.11,
-            "revenues_90d_arr": 45497481.17,
-            "fdv_or_mc": 589897868.0,
-            "fdv_fees_90d": 2.13,
-            "fdv_revenues_90d": 12.97,
+            "fees_90d_arr": 270055985.06,
+            "revenues_90d_arr": 44426335.94,
+            "fdv_or_mc": 684079495.0,
+            "fdv_fees_90d": 2.53,
+            "fdv_revenues_90d": 15.4,
             "highlight": false
           },
           {
             "name": "Pancakeswap",
             "type": "Protocol",
-            "fees_90d_arr": 169427698.58,
-            "revenues_90d_arr": 56084902.78,
-            "fdv_or_mc": 459587468.0,
-            "fdv_fees_90d": 2.71,
-            "fdv_revenues_90d": 8.19,
+            "fees_90d_arr": 166228811.12,
+            "revenues_90d_arr": 55145569.89,
+            "fdv_or_mc": 504219180.0,
+            "fdv_fees_90d": 3.03,
+            "fdv_revenues_90d": 9.14,
             "highlight": false
           },
           {
             "name": "Jupiter",
             "type": "Protocol",
-            "fees_90d_arr": 273933197.43,
-            "revenues_90d_arr": 93586539.27,
-            "fdv_or_mc": 1328408559.0,
-            "fdv_fees_90d": 4.85,
-            "fdv_revenues_90d": 14.19,
+            "fees_90d_arr": 274470137.25,
+            "revenues_90d_arr": 93016297.98,
+            "fdv_or_mc": 1450728010.0,
+            "fdv_fees_90d": 5.29,
+            "fdv_revenues_90d": 15.6,
             "highlight": false
           },
           {
@@ -148,7 +148,7 @@
         "tokenomics": "orange"
       },
       "conclusion": "Valuation appears relatively attractive versus current fee generation.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "Hyperliquid",
@@ -166,34 +166,34 @@
         "updated_at": "05-09-2025"
       },
       "adoption": {
-        "tvl": 7034271558.0,
-        "tvl_change_3m_pct": 3.0672707908433017
+        "tvl": 7137974988.0,
+        "tvl_change_3m_pct": 3.832480828245677
       },
       "tokenomics": {
-        "market_cap": 14126752774,
-        "fdv": 56468331934,
-        "mc_fdv": 0.2501712427154976,
+        "market_cap": 14742583579,
+        "fdv": 58932246918,
+        "mc_fdv": 0.25016157282299534,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 1195448425.83,
-        "fees_1y": 917424948.69,
-        "revenues_90d_arr": 934911575.89,
-        "revenues_1y": 698118237.0
+        "fees_90d_arr": 1216328137.28,
+        "fees_1y": 921827559.69,
+        "revenues_90d_arr": 950305746.94,
+        "revenues_1y": 701540329.0
       },
       "valuation": {
-        "fdv_fees_90d": 46.75,
-        "fdv_revenues_90d": 59.78,
+        "fdv_fees_90d": 48.85,
+        "fdv_revenues_90d": 62.52,
         "peer_table": [
           {
             "name": "Hyperliquid",
             "type": "Protocol",
-            "fees_90d_arr": 1195448425.83,
-            "revenues_90d_arr": 934911575.89,
-            "fdv_or_mc": 55887111010.0,
-            "fdv_fees_90d": 46.75,
-            "fdv_revenues_90d": 59.78,
+            "fees_90d_arr": 1216328137.28,
+            "revenues_90d_arr": 950305746.94,
+            "fdv_or_mc": 59416276655.0,
+            "fdv_fees_90d": 48.85,
+            "fdv_revenues_90d": 62.52,
             "highlight": true
           },
           {
@@ -266,7 +266,7 @@
         "tokenomics": "red"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "Raydium",
@@ -284,34 +284,34 @@
         "updated_at": null
       },
       "adoption": {
-        "tvl": 645388707.0,
-        "tvl_change_3m_pct": -42.397857002132454
+        "tvl": 690653878.0,
+        "tvl_change_3m_pct": -39.89891736032671
       },
       "tokenomics": {
-        "market_cap": 286492743,
-        "fdv": 588978464,
-        "mc_fdv": 0.48642312157613965,
+        "market_cap": 333289289,
+        "fdv": 685183894,
+        "mc_fdv": 0.4864231221990749,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 276570655.11,
-        "fees_1y": 163324239.0,
-        "revenues_90d_arr": 45497481.17,
-        "revenues_1y": 28249706.0
+        "fees_90d_arr": 270055985.06,
+        "fees_1y": 163037307.0,
+        "revenues_90d_arr": 44426335.94,
+        "revenues_1y": 28204176.0
       },
       "valuation": {
-        "fdv_fees_90d": 2.13,
-        "fdv_revenues_90d": 12.97,
+        "fdv_fees_90d": 2.53,
+        "fdv_revenues_90d": 15.4,
         "peer_table": [
           {
             "name": "Raydium",
             "type": "Protocol",
-            "fees_90d_arr": 276570655.11,
-            "revenues_90d_arr": 45497481.17,
-            "fdv_or_mc": 589897868.0,
-            "fdv_fees_90d": 2.13,
-            "fdv_revenues_90d": 12.97,
+            "fees_90d_arr": 270055985.06,
+            "revenues_90d_arr": 44426335.94,
+            "fdv_or_mc": 684079495.0,
+            "fdv_fees_90d": 2.53,
+            "fdv_revenues_90d": 15.4,
             "highlight": true
           },
           {
@@ -384,7 +384,7 @@
         "tokenomics": "red"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "Jupiter",
@@ -402,34 +402,34 @@
         "updated_at": "18-09-2025"
       },
       "adoption": {
-        "tvl": 1317824250.89723,
-        "tvl_change_3m_pct": -27.41829225692618
+        "tvl": 1380298834.4192002,
+        "tvl_change_3m_pct": -23.583856570999117
       },
       "tokenomics": {
-        "market_cap": 640678701,
-        "fdv": 1324350298,
-        "mc_fdv": 0.4837683065934569,
+        "market_cap": 702202095,
+        "fdv": 1451525627,
+        "mc_fdv": 0.4837683069029273,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 273933197.43,
-        "fees_1y": 260850014.73,
-        "revenues_90d_arr": 93586539.27,
-        "revenues_1y": 86444737.45
+        "fees_90d_arr": 274470137.25,
+        "fees_1y": 260999205.85,
+        "revenues_90d_arr": 93016297.98,
+        "revenues_1y": 86440693.56
       },
       "valuation": {
-        "fdv_fees_90d": 4.85,
-        "fdv_revenues_90d": 14.19,
+        "fdv_fees_90d": 5.29,
+        "fdv_revenues_90d": 15.6,
         "peer_table": [
           {
             "name": "Jupiter",
             "type": "Protocol",
-            "fees_90d_arr": 273933197.43,
-            "revenues_90d_arr": 93586539.27,
-            "fdv_or_mc": 1328408559.0,
-            "fdv_fees_90d": 4.85,
-            "fdv_revenues_90d": 14.19,
+            "fees_90d_arr": 274470137.25,
+            "revenues_90d_arr": 93016297.98,
+            "fdv_or_mc": 1450728010.0,
+            "fdv_fees_90d": 5.29,
+            "fdv_revenues_90d": 15.6,
             "highlight": true
           },
           {
@@ -496,13 +496,13 @@
       },
       "rag": {
         "governance": "orange",
-        "adoption": "orange",
+        "adoption": "green",
         "financials": "green",
         "valuation": "orange",
         "tokenomics": "red"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "PancakeSwap",
@@ -520,34 +520,34 @@
         "updated_at": "10-02-2025"
       },
       "adoption": {
-        "tvl": null,
-        "tvl_change_3m_pct": null
+        "tvl": 1656189000.0,
+        "tvl_change_3m_pct": -29.24362996424331
       },
       "tokenomics": {
-        "market_cap": 447476570,
-        "fdv": 461933432,
-        "mc_fdv": 0.9687035815151824,
+        "market_cap": 487854000,
+        "fdv": 503357624,
+        "mc_fdv": 0.969199584429062,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 169427698.58,
-        "fees_1y": 157612239.61,
-        "revenues_90d_arr": 56084902.78,
-        "revenues_1y": 53141644.64
+        "fees_90d_arr": 166228811.12,
+        "fees_1y": 157497339.96,
+        "revenues_90d_arr": 55145569.89,
+        "revenues_1y": 53093954.39
       },
       "valuation": {
-        "fdv_fees_90d": 2.71,
-        "fdv_revenues_90d": 8.19,
+        "fdv_fees_90d": 3.03,
+        "fdv_revenues_90d": 9.14,
         "peer_table": [
           {
             "name": "Pancakeswap",
             "type": "Protocol",
-            "fees_90d_arr": 169427698.58,
-            "revenues_90d_arr": 56084902.78,
-            "fdv_or_mc": 459587468.0,
-            "fdv_fees_90d": 2.71,
-            "fdv_revenues_90d": 8.19,
+            "fees_90d_arr": 166228811.12,
+            "revenues_90d_arr": 55145569.89,
+            "fdv_or_mc": 504219180.0,
+            "fdv_fees_90d": 3.03,
+            "fdv_revenues_90d": 9.14,
             "highlight": true
           },
           {
@@ -620,7 +620,7 @@
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "Aerodrome",
@@ -638,13 +638,13 @@
         "updated_at": "2026-05-08"
       },
       "adoption": {
-        "tvl": 220345650.0,
-        "tvl_change_3m_pct": -38.42089357868153
+        "tvl": 226496847.0,
+        "tvl_change_3m_pct": -37.85129338883861
       },
       "tokenomics": {
-        "market_cap": 65251779,
-        "fdv": 633456871,
-        "mc_fdv": 0.10300903184930486,
+        "market_cap": 67666829,
+        "fdv": 657746646,
+        "mc_fdv": 0.10287673743607352,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
@@ -728,7 +728,7 @@
         "tokenomics": "red"
       },
       "conclusion": "Overall profile appears balanced, with no immediate extreme positive or negative signal.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "Aave",
@@ -746,64 +746,64 @@
         "updated_at": "03-03-2026"
       },
       "adoption": {
-        "tvl": 13289265376.0,
-        "tvl_change_3m_pct": -27.420205207540903
+        "tvl": 13711954453.0,
+        "tvl_change_3m_pct": -24.95221507571922
       },
       "tokenomics": {
-        "market_cap": 1192620621,
-        "fdv": 1235422439,
-        "mc_fdv": 0.9653545081837388,
+        "market_cap": 1323968532,
+        "fdv": 1371481338,
+        "mc_fdv": 0.9653565785522923,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 694261686.06,
-        "fees_1y": 630472258.26,
-        "revenues_90d_arr": 120026405.33,
-        "revenues_1y": 96415296.43
+        "fees_90d_arr": 659508689.61,
+        "fees_1y": 621080708.26,
+        "revenues_90d_arr": 123771268.83,
+        "revenues_1y": 97268146.43
       },
       "valuation": {
-        "fdv_fees_90d": 1.76,
-        "fdv_revenues_90d": 10.19,
+        "fdv_fees_90d": 2.07,
+        "fdv_revenues_90d": 11.02,
         "peer_table": [
           {
             "name": "Aave",
             "type": "Protocol",
-            "fees_90d_arr": 694261686.06,
-            "revenues_90d_arr": 120026405.33,
-            "fdv_or_mc": 1223313521.0,
-            "fdv_fees_90d": 1.76,
-            "fdv_revenues_90d": 10.19,
+            "fees_90d_arr": 659508689.61,
+            "revenues_90d_arr": 123771268.83,
+            "fdv_or_mc": 1364494963.0,
+            "fdv_fees_90d": 2.07,
+            "fdv_revenues_90d": 11.02,
             "highlight": true
           },
           {
             "name": "Morpho",
             "type": "Protocol",
-            "fees_90d_arr": 429099061.74,
+            "fees_90d_arr": 410846222.85,
             "revenues_90d_arr": 0.0,
-            "fdv_or_mc": 1277051250.0,
-            "fdv_fees_90d": 2.98,
+            "fdv_or_mc": 1228636359.0,
+            "fdv_fees_90d": 2.99,
             "fdv_revenues_90d": null,
             "highlight": false
           },
           {
             "name": "Euler",
             "type": "Protocol",
-            "fees_90d_arr": 7272803.44,
-            "revenues_90d_arr": 67008.97,
-            "fdv_or_mc": 21064826.0,
-            "fdv_fees_90d": 2.9,
-            "fdv_revenues_90d": 314.36,
+            "fees_90d_arr": 7169516.56,
+            "revenues_90d_arr": 66829.63,
+            "fdv_or_mc": 21905402.0,
+            "fdv_fees_90d": 3.06,
+            "fdv_revenues_90d": 327.78,
             "highlight": false
           },
           {
             "name": "Kamino",
             "type": "Protocol",
-            "fees_90d_arr": 55903327.0,
-            "revenues_90d_arr": 7572375.17,
-            "fdv_or_mc": 195229544.0,
-            "fdv_fees_90d": 3.49,
-            "fdv_revenues_90d": 25.78,
+            "fees_90d_arr": 55807400.94,
+            "revenues_90d_arr": 7574686.83,
+            "fdv_or_mc": 191265824.0,
+            "fdv_fees_90d": 3.43,
+            "fdv_revenues_90d": 25.25,
             "highlight": false
           },
           {
@@ -870,13 +870,13 @@
       },
       "rag": {
         "governance": "orange",
-        "adoption": "orange",
+        "adoption": "green",
         "financials": "green",
         "valuation": "orange",
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "Sky",
@@ -894,34 +894,34 @@
         "updated_at": "08-05-2026"
       },
       "adoption": {
-        "tvl": 3446099822.0,
-        "tvl_change_3m_pct": -39.93402096368628
+        "tvl": 3934527588.0,
+        "tvl_change_3m_pct": -31.03611852456879
       },
       "tokenomics": {
-        "market_cap": 1005273443,
-        "fdv": 1013120535,
-        "mc_fdv": 0.9922545326751273,
+        "market_cap": 1034668685,
+        "fdv": 1042880548,
+        "mc_fdv": 0.9921257875451331,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 331806364.67,
-        "fees_1y": 376732108.0,
-        "revenues_90d_arr": 164801515.0,
-        "revenues_1y": 183284478.0
+        "fees_90d_arr": 331612058.94,
+        "fees_1y": 376366714.0,
+        "revenues_90d_arr": 165081048.22,
+        "revenues_1y": 183085718.0
       },
       "valuation": {
-        "fdv_fees_90d": 3.05,
-        "fdv_revenues_90d": 6.15,
+        "fdv_fees_90d": 3.15,
+        "fdv_revenues_90d": 6.33,
         "peer_table": [
           {
             "name": "Sky",
             "type": "Protocol",
-            "fees_90d_arr": 331806364.67,
-            "revenues_90d_arr": 164801515.0,
-            "fdv_or_mc": 1013323082.0,
-            "fdv_fees_90d": 3.05,
-            "fdv_revenues_90d": 6.15,
+            "fees_90d_arr": 331612058.94,
+            "revenues_90d_arr": 165081048.22,
+            "fdv_or_mc": 1045567744.0,
+            "fdv_fees_90d": 3.15,
+            "fdv_revenues_90d": 6.33,
             "highlight": true
           },
           {
@@ -994,7 +994,7 @@
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "Spark",
@@ -1012,34 +1012,34 @@
         "updated_at": "04-09-2025"
       },
       "adoption": {
-        "tvl": 3393069567.8471994,
-        "tvl_change_3m_pct": -45.10814610826623
+        "tvl": 3546003978.85168,
+        "tvl_change_3m_pct": -44.03686223518238
       },
       "tokenomics": {
         "market_cap": null,
         "fdv": null,
-        "mc_fdv": 112812483.0,
+        "mc_fdv": 115956579.0,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 234744485.89,
-        "fees_1y": 174141359.0,
-        "revenues_90d_arr": 12677050.22,
-        "revenues_1y": 6872646.0
+        "fees_90d_arr": 225030120.39,
+        "fees_1y": 171746465.0,
+        "revenues_90d_arr": 12044278.11,
+        "revenues_1y": 6700724.0
       },
       "valuation": {
-        "fdv_fees_90d": 0.48,
-        "fdv_revenues_90d": 8.9,
+        "fdv_fees_90d": 0.52,
+        "fdv_revenues_90d": 9.63,
         "peer_table": [
           {
             "name": "Spark",
             "type": "Protocol",
-            "fees_90d_arr": 234744485.89,
-            "revenues_90d_arr": 12677050.22,
-            "fdv_or_mc": 112812483.0,
-            "fdv_fees_90d": 0.48,
-            "fdv_revenues_90d": 8.9,
+            "fees_90d_arr": 225030120.39,
+            "revenues_90d_arr": 12044278.11,
+            "fdv_or_mc": 115956579.0,
+            "fdv_fees_90d": 0.52,
+            "fdv_revenues_90d": 9.63,
             "highlight": true
           },
           {
@@ -1112,7 +1112,7 @@
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "Ethena",
@@ -1130,34 +1130,34 @@
         "updated_at": "2026-05-08"
       },
       "adoption": {
-        "tvl": 4921492317.9538,
-        "tvl_change_3m_pct": 2.7072594071581024
+        "tvl": 4920176933.27219,
+        "tvl_change_3m_pct": 1.9378891684979527
       },
       "tokenomics": {
-        "market_cap": 1211496648,
-        "fdv": 1336823888,
-        "mc_fdv": 0.9062499996259792,
+        "market_cap": 1250983565,
+        "fdv": 1380395658,
+        "mc_fdv": 0.9062499999547231,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 242460893.26,
-        "fees_1y": 230567241.04,
-        "revenues_90d_arr": 1227409.27,
-        "revenues_1y": 2161343.72
+        "fees_90d_arr": 242470684.51,
+        "fees_1y": 230567840.04,
+        "revenues_90d_arr": 1237200.51,
+        "revenues_1y": 2161942.72
       },
       "valuation": {
-        "fdv_fees_90d": 5.49,
-        "fdv_revenues_90d": 1084.52,
+        "fdv_fees_90d": 5.68,
+        "fdv_revenues_90d": 1112.81,
         "peer_table": [
           {
             "name": "Ethena",
             "type": "Protocol",
-            "fees_90d_arr": 242460893.26,
-            "revenues_90d_arr": 1227409.27,
-            "fdv_or_mc": 1331153641.0,
-            "fdv_fees_90d": 5.49,
-            "fdv_revenues_90d": 1084.52,
+            "fees_90d_arr": 242470684.51,
+            "revenues_90d_arr": 1237200.51,
+            "fdv_or_mc": 1376764627.0,
+            "fdv_fees_90d": 5.68,
+            "fdv_revenues_90d": 1112.81,
             "highlight": true
           },
           {
@@ -1230,7 +1230,7 @@
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "Kamino",
@@ -1248,34 +1248,34 @@
         "updated_at": "15-09-2025"
       },
       "adoption": {
-        "tvl": 1027348520.0,
-        "tvl_change_3m_pct": -26.813431999935066
+        "tvl": 1068408958.0,
+        "tvl_change_3m_pct": -24.96309727442788
       },
       "tokenomics": {
-        "market_cap": 119902991,
-        "fdv": 194963309,
-        "mc_fdv": 0.6150028516391256,
+        "market_cap": 118159431,
+        "fdv": 191893181,
+        "mc_fdv": 0.6157562784891246,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 55903327.0,
-        "fees_1y": 59597062.0,
-        "revenues_90d_arr": 7572375.17,
-        "revenues_1y": 8848445.0
+        "fees_90d_arr": 55807400.94,
+        "fees_1y": 59518492.0,
+        "revenues_90d_arr": 7574686.83,
+        "revenues_1y": 8838607.0
       },
       "valuation": {
-        "fdv_fees_90d": 3.49,
-        "fdv_revenues_90d": 25.78,
+        "fdv_fees_90d": 3.43,
+        "fdv_revenues_90d": 25.25,
         "peer_table": [
           {
             "name": "Kamino",
             "type": "Protocol",
-            "fees_90d_arr": 55903327.0,
-            "revenues_90d_arr": 7572375.17,
-            "fdv_or_mc": 195229544.0,
-            "fdv_fees_90d": 3.49,
-            "fdv_revenues_90d": 25.78,
+            "fees_90d_arr": 55807400.94,
+            "revenues_90d_arr": 7574686.83,
+            "fdv_or_mc": 191265824.0,
+            "fdv_fees_90d": 3.43,
+            "fdv_revenues_90d": 25.25,
             "highlight": true
           },
           {
@@ -1342,13 +1342,13 @@
       },
       "rag": {
         "governance": "orange",
-        "adoption": "orange",
+        "adoption": "green",
         "financials": "green",
         "valuation": "red",
         "tokenomics": "orange"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "Morpho",
@@ -1366,33 +1366,33 @@
         "updated_at": "01-09-2025"
       },
       "adoption": {
-        "tvl": 7926493457.0,
-        "tvl_change_3m_pct": -18.891441278543176
+        "tvl": 8197499946.0,
+        "tvl_change_3m_pct": -15.591190435309098
       },
       "tokenomics": {
-        "market_cap": 899483630,
-        "fdv": 1272363218,
-        "mc_fdv": 0.7069393529104674,
+        "market_cap": 857990317,
+        "fdv": 1213590646,
+        "mc_fdv": 0.7069849457293856,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 429099061.74,
-        "fees_1y": 246206941.2,
+        "fees_90d_arr": 410846222.85,
+        "fees_1y": 241974510.2,
         "revenues_90d_arr": 0.0,
         "revenues_1y": 0.0
       },
       "valuation": {
-        "fdv_fees_90d": 2.98,
+        "fdv_fees_90d": 2.99,
         "fdv_revenues_90d": null,
         "peer_table": [
           {
             "name": "Morpho",
             "type": "Protocol",
-            "fees_90d_arr": 429099061.74,
+            "fees_90d_arr": 410846222.85,
             "revenues_90d_arr": 0.0,
-            "fdv_or_mc": 1277051250.0,
-            "fdv_fees_90d": 2.98,
+            "fdv_or_mc": 1228636359.0,
+            "fdv_fees_90d": 2.99,
             "fdv_revenues_90d": null,
             "highlight": true
           },
@@ -1466,7 +1466,7 @@
         "tokenomics": "orange"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "Euler",
@@ -1484,34 +1484,34 @@
         "updated_at": "01-09-2025"
       },
       "adoption": {
-        "tvl": 178847172.0,
-        "tvl_change_3m_pct": -46.796064095915554
+        "tvl": 181598624.0,
+        "tvl_change_3m_pct": -46.571096305184135
       },
       "tokenomics": {
-        "market_cap": 18267278,
-        "fdv": 20659921,
-        "mc_fdv": 0.8841891505780686,
+        "market_cap": 19785317,
+        "fdv": 22376792,
+        "mc_fdv": 0.8841891634868841,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 7272803.44,
-        "fees_1y": 25531421.0,
-        "revenues_90d_arr": 67008.97,
-        "revenues_1y": 1167963.78
+        "fees_90d_arr": 7169516.56,
+        "fees_1y": 25377172.0,
+        "revenues_90d_arr": 66829.63,
+        "revenues_1y": 1158574.26
       },
       "valuation": {
-        "fdv_fees_90d": 2.9,
-        "fdv_revenues_90d": 314.36,
+        "fdv_fees_90d": 3.06,
+        "fdv_revenues_90d": 327.78,
         "peer_table": [
           {
             "name": "Euler",
             "type": "Protocol",
-            "fees_90d_arr": 7272803.44,
-            "revenues_90d_arr": 67008.97,
-            "fdv_or_mc": 21064826.0,
-            "fdv_fees_90d": 2.9,
-            "fdv_revenues_90d": 314.36,
+            "fees_90d_arr": 7169516.56,
+            "revenues_90d_arr": 66829.63,
+            "fdv_or_mc": 21905402.0,
+            "fdv_fees_90d": 3.06,
+            "fdv_revenues_90d": 327.78,
             "highlight": true
           },
           {
@@ -1584,7 +1584,7 @@
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "Lido",
@@ -1602,34 +1602,34 @@
         "updated_at": "15-09-2025"
       },
       "adoption": {
-        "tvl": 12734860034.0,
-        "tvl_change_3m_pct": -47.02250600479027
+        "tvl": 13911180655.0,
+        "tvl_change_3m_pct": -42.81886118815114
       },
       "tokenomics": {
-        "market_cap": 152130969,
-        "fdv": 184866250,
-        "mc_fdv": 0.8229245143448304,
+        "market_cap": 164998682,
+        "fdv": 200502815,
+        "mc_fdv": 0.8229245160473183,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 601233366.96,
-        "fees_1y": 563504518.36,
-        "revenues_90d_arr": 33325004.71,
-        "revenues_1y": 30976615.45
+        "fees_90d_arr": 601653989.31,
+        "fees_1y": 563229780.46,
+        "revenues_90d_arr": 34275245.07,
+        "revenues_1y": 30961962.29
       },
       "valuation": {
-        "fdv_fees_90d": 0.31,
-        "fdv_revenues_90d": 5.55,
+        "fdv_fees_90d": 0.33,
+        "fdv_revenues_90d": 5.83,
         "peer_table": [
           {
             "name": "Lido",
             "type": "Protocol",
-            "fees_90d_arr": 601233366.96,
-            "revenues_90d_arr": 33325004.71,
-            "fdv_or_mc": 184819676.0,
-            "fdv_fees_90d": 0.31,
-            "fdv_revenues_90d": 5.55,
+            "fees_90d_arr": 601653989.31,
+            "revenues_90d_arr": 34275245.07,
+            "fdv_or_mc": 199744898.0,
+            "fdv_fees_90d": 0.33,
+            "fdv_revenues_90d": 5.83,
             "highlight": true
           },
           {
@@ -1702,7 +1702,7 @@
         "tokenomics": "green"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     },
     {
       "protocol": "Jito",
@@ -1720,34 +1720,34 @@
         "updated_at": "15-09-2025"
       },
       "adoption": {
-        "tvl": 566637424.22842,
-        "tvl_change_3m_pct": -46.52278356075966
+        "tvl": 609523227.58434,
+        "tvl_change_3m_pct": -44.596211998380994
       },
       "tokenomics": {
-        "market_cap": 86121217,
-        "fdv": 156138852,
-        "mc_fdv": 0.5515681452557368,
+        "market_cap": 88615253,
+        "fdv": 160444905,
+        "mc_fdv": 0.5523095482527164,
         "unlocked_pct": null,
         "unlock_12m_pct": null
       },
       "financials": {
-        "fees_90d_arr": 110460071.67,
-        "fees_1y": 121815780.0,
-        "revenues_90d_arr": 7999206.17,
-        "revenues_1y": 8687806.0
+        "fees_90d_arr": 109109474.33,
+        "fees_1y": 121129119.0,
+        "revenues_90d_arr": 7922097.89,
+        "revenues_1y": 8667619.0
       },
       "valuation": {
-        "fdv_fees_90d": 1.42,
-        "fdv_revenues_90d": 19.61,
+        "fdv_fees_90d": 1.49,
+        "fdv_revenues_90d": 20.49,
         "peer_table": [
           {
             "name": "Jito",
             "type": "Protocol",
-            "fees_90d_arr": 110460071.67,
-            "revenues_90d_arr": 7999206.17,
-            "fdv_or_mc": 156836024.0,
-            "fdv_fees_90d": 1.42,
-            "fdv_revenues_90d": 19.61,
+            "fees_90d_arr": 109109474.33,
+            "revenues_90d_arr": 7922097.89,
+            "fdv_or_mc": 162314480.0,
+            "fdv_fees_90d": 1.49,
+            "fdv_revenues_90d": 20.49,
             "highlight": true
           },
           {
@@ -1820,7 +1820,7 @@
         "tokenomics": "red"
       },
       "conclusion": "Governance structure limits conviction despite the protocol’s strengths.",
-      "generated_at": "2026-12-06T00:30:12.701514+00:00"
+      "generated_at": "2026-12-07T00:30:08.797408+00:00"
     }
   ]
 }
